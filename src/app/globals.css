@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0c0f1a;
+  color: white;
+  font-family: sans-serif;
+}
+
+/* Hero gradient */
+.hero-bg {
+  background:
+    radial-gradient(circle at 15% 40%, rgba(0, 122, 255, 0.3), transparent 40%),
+    radial-gradient(circle at 85% 70%, rgba(255, 0, 140, 0.3), transparent 50%),
+    #0c0f1a;
+}
+
+/* Glass cards */
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  backdrop-filter: blur(20px);
+  transition: all 0.3s ease;
+}
+
+.glass:hover {
+  transform: translateY(-6px);
+}
+
+/* Glow text */
+.glow {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+/* Car shadow */
+.car-shadow {
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.7));
+}
