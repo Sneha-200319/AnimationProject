@@ -1,0 +1,3 @@
+:HL["/Hero-Animation/_next/static/chunks/8f6ae57f2b59df63.css","style"]
+:HL["/Hero-Animation/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"buildId":"ZUjJ5no67bc88fS4I-ZAI","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
