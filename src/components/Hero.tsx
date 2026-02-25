@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import Image from "next/image";
 import { gsap } from "gsap";
 import { registerGSAP } from "../utils/gsap";
 
@@ -70,10 +69,10 @@ export default function Hero() {
     >
       {/* HEADLINE */}
       <div
-        ref={headlineRef}
-        className="absolute top-20 w-full text-center text-6xl md:text-7xl font-extrabold tracking-[0.65em] glow z-30 transition-opacity"
+         ref={headlineRef}
+         className="absolute inset-0 flex items-center justify-center text-6xl md:text-7xl font-extrabold tracking-[0.65em] glow z-30 transition-opacity text-center"
       >
-        W E L C O M E &nbsp; I T Z F I Z Z
+          W E L C O M E &nbsp; I T Z F I Z Z
       </div>
 
       {/* CAR */}
@@ -81,12 +80,11 @@ export default function Hero() {
         ref={carRef}
         className="absolute bottom-28 right-0 z-20 will-change-transform"
       >
-        <Image
+        <img
           src="/car.png"
           alt="Car"
           width={950}
           height={400}
-          priority
           className="drop-shadow-2xl"
         />
       </div>
